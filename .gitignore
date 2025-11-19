@@ -1,0 +1,18 @@
+# Simulation outputs
+*.vcd
+*.log
+*.out
+*.wlf
+
+# Temp files
+*.o
+.DS_Store
+
+# Vivado/Modelsim optional junk
+*.jou
+*.str
+*.pb
+*.rpt
+*.cache
+*.runs
+*.xpr
